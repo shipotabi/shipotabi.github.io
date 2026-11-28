@@ -1,0 +1,4 @@
+# GitHub Pages で公開しないファイル（エージェント向けの指示）
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
